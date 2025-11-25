@@ -294,7 +294,7 @@
       <attributes/>
       <specification_method>filename</specification_method>
       <trans_object_id/>
-      <filename>C:\GIT\ISI_ETL_FT1\transformation\01_extract.ktr</filename>
+      <filename>/home/tiago/Transferências/ISI_ETL_FT1/transformation/01_extract.ktr</filename>
       <transname/>
       <arg_from_previous>N</arg_from_previous>
       <params_from_previous>N</params_from_previous>
@@ -333,7 +333,7 @@
       <attributes/>
       <specification_method>filename</specification_method>
       <trans_object_id/>
-      <filename>C:\GIT\ISI_ETL_FT1\transformation\02_transform.ktr</filename>
+      <filename>/home/tiago/Transferências/ISI_ETL_FT1/transformation/02_transform.ktr</filename>
       <transname/>
       <arg_from_previous>N</arg_from_previous>
       <params_from_previous>N</params_from_previous>
@@ -372,7 +372,7 @@
       <attributes/>
       <specification_method>filename</specification_method>
       <trans_object_id/>
-      <filename>C:\GIT\ISI_ETL_FT1\transformation\03_load.ktr</filename>
+      <filename>/home/tiago/Transferências/ISI_ETL_FT1/transformation/03_load.ktr</filename>
       <transname/>
       <arg_from_previous>N</arg_from_previous>
       <params_from_previous>N</params_from_previous>
@@ -411,11 +411,11 @@
       <attributes/>
       <start>Y</start>
       <dummy>N</dummy>
-      <repeat>N</repeat>
-      <schedulerType>0</schedulerType>
-      <intervalSeconds>0</intervalSeconds>
-      <intervalMinutes>60</intervalMinutes>
-      <hour>12</hour>
+      <repeat>Y</repeat>
+      <schedulerType>2</schedulerType>
+      <intervalSeconds>10</intervalSeconds>
+      <intervalMinutes>61</intervalMinutes>
+      <hour>20</hour>
       <minutes>0</minutes>
       <weekDay>1</weekDay>
       <DayOfMonth>1</DayOfMonth>
